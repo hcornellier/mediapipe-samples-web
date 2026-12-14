@@ -23,6 +23,7 @@ export interface TaskPlatformSamples {
   android: string;
   ios: string;
   python: string;
+  flutter: string;
 }
 
 export interface TaskBannerLinks {
@@ -44,6 +45,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/object_detection/ios',
       python:
         'https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/object_detection/python/object_detector.ipynb',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/vision/object_detector',
     },
     stackblitzUrl:
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Fobject-detector.ts',
@@ -58,6 +60,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/face_detector/ios',
       python:
         'https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/face_detector/python/face_detector.ipynb',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/vision/face_detector',
     },
     stackblitzUrl:
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Fface-detector.ts',
@@ -72,6 +75,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/face_landmarker/ios',
       python:
         'https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/face_landmarker/python/%5BMediaPipe_Python_Tasks%5D_Face_Landmarker.ipynb',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/vision/face_landmarker',
     },
     stackblitzUrl:
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Fface-landmarker.ts',
@@ -86,6 +90,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/hand_landmarker/ios',
       python:
         'https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/hand_landmarker/python/hand_landmarker.ipynb',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/vision/hand_landmarker',
     },
     stackblitzUrl:
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Fhand-landmarker.ts',
@@ -100,6 +105,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/pose_landmarker/ios',
       python:
         'https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/pose_landmarker/python/%5BMediaPipe_Python_Tasks%5D_Pose_Landmarker.ipynb',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/vision/pose_landmarker',
     },
     stackblitzUrl:
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Fpose-landmarker.ts',
@@ -113,6 +119,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       android: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/holistic_landmarker/android',
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/holistic_landmarker/ios',
       python: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/holistic_landmarker/python',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/vision/holistic_landmarker',
     },
     stackblitzUrl:
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Fholistic-landmarker.ts',
@@ -127,6 +134,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/image_classification/ios',
       python:
         'https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/image_classification/python/image_classifier.ipynb',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/vision/image_classifier',
     },
     stackblitzUrl:
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Fimage-classifier.ts',
@@ -141,6 +149,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/gesture_recognizer/ios',
       python:
         'https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/gesture_recognizer/python/gesture_recognizer.ipynb',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/vision/gesture_recognizer',
     },
     stackblitzUrl:
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Fgesture-recognizer.ts',
@@ -157,6 +166,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/interactive_segmentation/ios',
       python:
         'https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/main/examples/interactive_segmentation/python/interactive_segmenter.ipynb',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/vision/interactive_segmenter',
     },
     stackblitzUrl:
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Finteractive-segmenter.ts',
@@ -171,6 +181,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/image_segmentation/ios',
       python:
         'https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/image_segmentation/python/image_segmentation.ipynb',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/vision/image_segmenter',
     },
     stackblitzUrl:
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Fimage-segmenter.ts',
@@ -185,6 +196,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/image_embedder/ios',
       python:
         'https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/image_embedder/python/image_embedder.ipynb',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/vision/image_embedder',
     },
     stackblitzUrl:
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Fimage-embedder.ts',
@@ -199,6 +211,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/audio_classifier/ios',
       python:
         'https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/audio_classifier/python/audio_classification.ipynb',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/audio/audio_classifier',
     },
     stackblitzUrl:
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Faudio-classifier.ts',
@@ -212,6 +225,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       android: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/audio_transcriber/android',
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/audio_transcriber/ios',
       python: '',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/audio/audio_transcriber',
     },
     stackblitzUrl:
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Faudio-transcriber.ts',
@@ -225,6 +239,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       android: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/text_to_speech/android',
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/text_to_speech/ios',
       python: '',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/audio/text_to_speech',
     },
     stackblitzUrl:
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Ftext-to-speech.ts',
@@ -239,6 +254,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/text_classification/ios',
       python:
         'https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/text_classification/python/text_classifier.ipynb',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/text/text_classifier',
     },
     stackblitzUrl:
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Ftext-classifier.ts',
@@ -253,6 +269,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/language_detector/ios',
       python:
         'https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/language_detector/python/%5BMediaPipe_Python_Tasks%5D_Language_Detector.ipynb',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/text/language_detector',
     },
     stackblitzUrl:
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Flanguage-detector.ts',
@@ -267,6 +284,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/text_embedder/ios',
       python:
         'https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/text_embedder/python/text_embedder.ipynb',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/text/text_embedder',
     },
     stackblitzUrl:
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Ftext-embedder.ts',
@@ -280,6 +298,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       android: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/decision_maker/android',
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/decision_maker/ios',
       python: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/decision_maker/python',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/decision/decision_maker',
     },
     stackblitzUrl:
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Fdecision-maker.ts',
@@ -294,6 +313,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       android: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/decision_maker/android',
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/decision_maker/ios',
       python: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/decision_maker/python',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/decision/decision_maker',
     },
     stackblitzUrl:
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Fdecision-maker-vision.ts',
@@ -307,6 +327,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       android: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/decision_maker/android',
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/decision_maker/ios',
       python: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/decision_maker/python',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/decision/decision_maker',
     },
     stackblitzUrl: 'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Fdino-game.ts',
   },
@@ -319,6 +340,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       android: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/universal_embedder/android',
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/universal_embedder/ios',
       python: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/universal_embedder/python',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/retrieval/universal_embedder',
     },
     stackblitzUrl:
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Funiversal-embedder.ts',
@@ -332,6 +354,7 @@ export const TASK_BANNER_LINKS: Record<string, TaskBannerLinks> = {
       android: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/semantic_retriever/android',
       ios: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/semantic_retriever/ios',
       python: 'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/semantic_retriever/python',
+      flutter: 'https://github.com/google/flutter-mediapipe/tree/main/samples/retrieval/semantic_retriever',
     },
     stackblitzUrl:
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Fsemantic-retriever.ts',
@@ -404,6 +427,14 @@ export function renderBanner(container: HTMLElement) {
             class="docs-banner-sample-link"
             title="Python sample notebook"
           >Python</a>
+          <a
+            id="banner-sample-flutter"
+            href="${defaultLinks.samples.flutter}"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="docs-banner-sample-link"
+            title="Flutter sample code"
+          >Flutter</a>
         </div>
         <a
           id="banner-stackblitz"
@@ -439,6 +470,7 @@ export function updateBanner(routeKey: string) {
   const androidSampleLink = document.getElementById('banner-sample-android') as HTMLAnchorElement | null;
   const iosSampleLink = document.getElementById('banner-sample-ios') as HTMLAnchorElement | null;
   const pythonSampleLink = document.getElementById('banner-sample-python') as HTMLAnchorElement | null;
+  const flutterSampleLink = document.getElementById('banner-sample-flutter') as HTMLAnchorElement | null;
   const stackblitzLink = document.getElementById('banner-stackblitz') as HTMLAnchorElement | null;
 
   if (taskDocsLink) {
@@ -458,6 +490,9 @@ export function updateBanner(routeKey: string) {
   }
   if (pythonSampleLink) {
     pythonSampleLink.href = links.samples.python;
+  }
+  if (flutterSampleLink) {
+    flutterSampleLink.href = links.samples.flutter;
   }
   if (stackblitzLink) {
     stackblitzLink.href = links.stackblitzUrl;
