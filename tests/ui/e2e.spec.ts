@@ -112,6 +112,7 @@ test.describe('Navigation & UI', () => {
     const androidSampleLink = page.locator('#banner-sample-android');
     const iosSampleLink = page.locator('#banner-sample-ios');
     const pythonSampleLink = page.locator('#banner-sample-python');
+    const flutterSampleLink = page.locator('#banner-sample-flutter');
 
     await expect(webSampleLink).toHaveAttribute(
       'href',
@@ -128,6 +129,10 @@ test.describe('Navigation & UI', () => {
     await expect(pythonSampleLink).toHaveAttribute(
       'href',
       'https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/object_detection/python/object_detector.ipynb'
+    );
+    await expect(flutterSampleLink).toHaveAttribute(
+      'href',
+      'https://github.com/google/flutter-mediapipe/tree/main/samples/vision/object_detector'
     );
 
     const stackblitzLink = page.locator('#banner-stackblitz');
@@ -160,6 +165,10 @@ test.describe('Navigation & UI', () => {
       'href',
       'https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/image_segmentation/python/image_segmentation.ipynb'
     );
+    await expect(flutterSampleLink).toHaveAttribute(
+      'href',
+      'https://github.com/google/flutter-mediapipe/tree/main/samples/vision/image_segmenter'
+    );
     await expect(stackblitzLink).toHaveAttribute(
       'href',
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Fimage-segmenter.ts'
@@ -188,6 +197,10 @@ test.describe('Navigation & UI', () => {
       'href',
       'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/universal_embedder/python'
     );
+    await expect(flutterSampleLink).toHaveAttribute(
+      'href',
+      'https://github.com/google/flutter-mediapipe/tree/main/samples/retrieval/universal_embedder'
+    );
     await expect(stackblitzLink).toHaveAttribute(
       'href',
       'https://stackblitz.com/github/google-ai-edge/mediapipe-samples-web?file=src%2Ftasks%2Funiversal-embedder.ts'
@@ -215,6 +228,10 @@ test.describe('Navigation & UI', () => {
     await expect(pythonSampleLink).toHaveAttribute(
       'href',
       'https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/semantic_retriever/python'
+    );
+    await expect(flutterSampleLink).toHaveAttribute(
+      'href',
+      'https://github.com/google/flutter-mediapipe/tree/main/samples/retrieval/semantic_retriever'
     );
     await expect(stackblitzLink).toHaveAttribute(
       'href',
