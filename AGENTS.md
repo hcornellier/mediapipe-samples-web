@@ -80,7 +80,7 @@ pnpm exec playwright test --project=spec-validation --grep "vision/object_detect
   1. `src/main.ts` (`routes` map)
   2. `src/ui/sidebar.ts` (desktop & drawer nav links)
   3. `src/ui/mobile-nav.ts` (`#mobile-task-select` `<option>` list)
-  4. `src/ui/banner.ts` (`TASK_BANNER_LINKS` docs, GitHub source, Android/iOS/Python links, StackBlitz URL)
+  4. `src/ui/banner.ts` (`TASK_BANNER_LINKS` docs, GitHub source, Android/iOS/Python/Flutter links, StackBlitz URL)
   5. `src/ui/cover-page.ts` (home page domain cards)
 
 ### Task & Worker Patterns (`src/components/`, `src/tasks/`, `src/workers/`)
